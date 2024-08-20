@@ -9,4 +9,4 @@ Deadly Dinos: Park Tycoon (DD:PT) is an official spin-off mod of DragN's Deadly 
 DD:PT is it's own mod and is `not` an addon to DDD, and shouldn't be used with it. Using both mods at once may cause world damage, dino and item duplications, and other unforeseen damages to your world(s). This mod cannot replace old dinos or items if added to a world that already has DDD.
 
 
-> > > ![image](https://github.com/user-attachments/assets/b7d3a042-9a4f-47b6-841e-bdf38eead031)
+                            ![image](https://github.com/user-attachments/assets/b7d3a042-9a4f-47b6-841e-bdf38eead031)
