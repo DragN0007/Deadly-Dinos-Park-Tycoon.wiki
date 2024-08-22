@@ -15,7 +15,7 @@ Place your DNA Petri Dish in the Embryo Initiator, along with a Raw Chicken, a F
 
 ![injector](https://github.com/user-attachments/assets/56bfb9ba-12f9-4994-97f5-efde67065882)
 
-Lastly, place your Embryo in the Embryo Injector along with a Turtle Egg. When it's successful, you'll receive a dinosaur egg!.
+Lastly, place your Embryo in the Embryo Injector along with a Turtle Egg. When it's successful, you'll receive a dinosaur egg!
 
 Hatch your new egg by right-clicking it on the ground. 
 
