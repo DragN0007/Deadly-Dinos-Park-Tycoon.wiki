@@ -20,13 +20,21 @@ Hatch your new egg by right-clicking it on the ground.
 Success Rates are different according to the bench type and the bone type. 
 
 **Fossils:**
+
 Acid Vat: 33%
+
 DNA Extractor: 33%
+
 Embryo Initiator: 25%
+
 Embryo Injector: 75%
 
 **Bones:**
+
 Acid Vat: 50%
+
 DNA Extractor: 50%
+
 Embryo Initiator: 50%
+
 Embryo Injector: 85%
